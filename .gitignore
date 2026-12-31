@@ -1,0 +1,26 @@
+# Build outputs
+bootstrap/stage0/build/
+build/
+out/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+a.out
+
+# Bootstrap assembly/temp artifacts
+*.s
+*.ll
+
+# Tooling
+compile_commands.json
+.cache/
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+*.swp

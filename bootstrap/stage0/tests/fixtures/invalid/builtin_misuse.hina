@@ -1,0 +1,4 @@
+fn main() -> Int {
+    __builtin_print_i64(true)
+    return 0
+}

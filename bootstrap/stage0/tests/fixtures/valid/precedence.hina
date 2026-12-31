@@ -1,0 +1,10 @@
+fn calc(x: Int) -> Int {
+    return 2 + 3 * x - 8 / 2 + 17 % 5
+}
+
+fn main() -> Int {
+    if calc(4) == 12 {
+        return 0
+    }
+    return 1
+}

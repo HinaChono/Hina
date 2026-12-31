@@ -1,0 +1,18 @@
+fn square(n: Int) -> Int {
+    return n * n
+}
+
+fn main() -> Int {
+    var acc = 0
+    var i = 1
+    while i <= 10 {
+        acc = acc + i
+        i = i + 1
+    }
+    if acc == 55 && square(3) == 9 {
+        __builtin_print_i64(acc)
+        return 0
+    } else {
+        return 1
+    }
+}

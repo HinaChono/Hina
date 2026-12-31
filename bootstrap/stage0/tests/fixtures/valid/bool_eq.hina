@@ -1,0 +1,8 @@
+fn main() -> Int {
+    let a = true
+    let b = 1 < 2
+    if a == b && (false || !false) {
+        return 0
+    }
+    return 1
+}

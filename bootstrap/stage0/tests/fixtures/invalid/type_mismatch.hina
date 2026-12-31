@@ -1,0 +1,3 @@
+fn main() -> Int { let x: Int = true
+    return 0
+}
